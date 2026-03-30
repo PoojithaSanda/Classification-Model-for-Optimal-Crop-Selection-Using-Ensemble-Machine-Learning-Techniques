@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Crop Recommendation System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("/static/images/login1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .navbar {
+            background-color: #8BC34A;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 700px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.95);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #4CAF50;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 15px;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div>
+        <a href="/home">Home</a>
+        <a href="/recommend">Crop Recommendation</a>
+        <a href="/about">About</a>
+    </div>
+    <div>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- About Content -->
+<div class="container">
+    <h2>About Crop Recommendation System</h2>
+
+    <p>
+        The Crop Recommendation System is a web-based application designed to assist farmers in selecting
+        the most suitable crop for cultivation based on soil and environmental conditions.
+        The system aims to improve agricultural productivity and reduce crop failure.
+    </p>
+
+    <p>
+        This application uses an <strong>ensemble machine learning model (Random Forest)</strong> trained on
+        agricultural data including soil nutrients, temperature, humidity, pH value, and rainfall.
+        Based on these inputs, the system predicts the optimal crop for farming.
+    </p>
+
+    <p>
+        The system provides not only the crop recommendation but also additional information such as:
+    </p>
+
+    <ul>
+        <li>Suitable soil and climate conditions</li>
+        <li>Common diseases affecting the crop</li>
+        <li>Recommended pesticides and treatments</li>
+        <li>Basic nutrient management suggestions</li>
+    </ul>
+
+    <p>
+        By integrating machine learning with modern web technologies, this system supports
+        <strong>smart and sustainable agriculture</strong>, helping farmers make informed decisions.
+    </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | Crop Recommendation System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #8BC34A;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Banner */
+        .banner {
+            background: url("/static/images/banner1.jpg");
+            height: 350px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Section */
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 10px;
+            color: #4CAF50;
+        }
+
+        .card p {
+            padding: 0 10px 20px;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div>
+        <a href="/home">Home</a>
+        <a href="/recommend">Crop Recommendation</a>
+        <a href="/about">About</a>
+    </div>
+    <div>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+    Agriculture contributes significantly to food production worldwide
+</div>
+
+<!-- Crop Categories -->
+<div class="section">
+    <h2>Crop Categories</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/food.jpg') }}" alt="Food Crops">
+            <h3>Food Crops</h3>
+            <p>Food crops provide essential energy and nutrition required for human survival.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/cash.jpg') }}" alt="Cash Crops">
+            <h3>Cash Crops</h3>
+            <p>Cash crops are grown mainly for selling in markets to earn profit.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/fruit.jpg') }}" alt="Fruit Crops">
+            <h3>Fruit Crops</h3>
+            <p>Fruit crops provide vitamins and minerals essential for good health.</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- Nutrients Section -->
+<div class="section">
+
+    <h2>Essential Soil Nutrients</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/nitrogen.jpg') }}" alt="Nitrogen">
+            <h3>Nitrogen (N)</h3>
+            <p>Helps in plant growth and chlorophyll production.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/phosphorus.jpg') }}" alt="Phosphorus">
+            <h3>Phosphorus (P)</h3>
+            <p>Supports root development and energy transfer.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/potassium.jpg') }}" alt="Potassium">
+            <h3>Potassium (K)</h3>
+            <p>Improves disease resistance and water regulation.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Crop Recommendation System | Smart Agriculture
+</footer>
+
+</body>
+</html>
